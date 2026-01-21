@@ -1,0 +1,14 @@
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/bin/Debug/net8.0/gondolkoztato
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/bin/Debug/net8.0/gondolkoztato.deps.json
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/bin/Debug/net8.0/gondolkoztato.runtimeconfig.json
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/bin/Debug/net8.0/gondolkoztato.dll
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/bin/Debug/net8.0/gondolkoztato.pdb
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/obj/Debug/net8.0/gondolkoztato.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/obj/Debug/net8.0/gondolkoztato.AssemblyInfoInputs.cache
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/obj/Debug/net8.0/gondolkoztato.AssemblyInfo.cs
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/obj/Debug/net8.0/gondolkoztato.csproj.CoreCompileInputs.cache
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/obj/Debug/net8.0/gondolkoztato.dll
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/obj/Debug/net8.0/refint/gondolkoztato.dll
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/obj/Debug/net8.0/gondolkoztato.pdb
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/obj/Debug/net8.0/gondolkoztato.genruntimeconfig.cache
+/Users/aprobence/Documents/Iskola/programozas/IKT 2025-26/Sorbarendezés Projekt/gondolkoztato/gondolkoztato/obj/Debug/net8.0/ref/gondolkoztato.dll
